@@ -1,29 +1,20 @@
-Engineer | Coder | Hardware Hacker
+### Hi, I'm Abdulsalam
 
-Hi, I’m Abdulsalam — an Electronic & Electrical Engineering student at the University of Leeds. I love building real-world systems that combine hardware and software in creative ways.
+Final-year MEng Electronic & Electrical Engineering student at the University of Leeds.
+Most of my projects mix electronics and code.
 
-I’ve coded combat robots for the Robot Fight League, including weapon systems and movement control, blending C++ with microcontroller logic to bring aggressive machines to life. I’ve also worked on autonomous vehicles, simulation rigs at Caterpillar, and custom embedded game consoles.
+**Currently working on**
+- **MEng project:** estimating the rooftop solar PV potential of Leeds from LiDAR data (Python: rasterio, geopandas, pvlib)
+- **[CirKit](https://github.com/Abdulsalam612/circuit-designer):** a browser circuit editor with a live DC simulator and guided electronics lessons ([try it](https://circuit-designer.vercel.app))
 
-Tech I enjoy:
-🤖 Embedded C++ & MCU Programming
-💥 Robotics (Weapon Systems, Motion Control)
-🔌 FPGA & Digital Design (Verilog)
-🧪 System Simulation & Testing
-📐 PCB Design & Rapid Prototyping
+**Things I've built**
+- [Solar Panel Emulator, input system](https://github.com/Abdulsalam612/Solar-Panel-Input-Embed-System): offline ESP32 sensing and control node with a captive-portal dashboard, on-chip data logging and a thermal safety loop
+- Robot Fight League combat robots ([2023](https://github.com/Abdulsalam612/Robot-Fight-League-2023), [2024](https://github.com/Abdulsalam612/Robot-Fight-League-2024)): weapon and drive control in C++ on an ESP32, driven by a PS4 controller
+- [Bullet Time](https://github.com/harith-alsafi/bullet-time): a game made in Python (pygame) with a friend at a hackathon
+- [Tea Time](https://github.com/Abdulsalam612/Tea-Time-Embed-Game): an embedded game in C
+- Placement at Caterpillar (Perkins Engines): simulation rigs; also work on autonomous vehicles
 
-Let’s connect and build something powerful.
+**Tools I use**
+Embedded C/C++ (ESP32, microcontrollers) · Python (data and geospatial) · TypeScript / React / Next.js · MATLAB · Verilog / FPGA · PCB design · Git
 
-<!--
-**Abdulsalam612/Abdulsalam612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/abdulsalam-sami)
